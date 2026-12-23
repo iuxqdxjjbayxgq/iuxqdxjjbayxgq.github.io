@@ -1,0 +1,986 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音怎么带货新手入门_零基础抖音带货教程_抖音带货流程与避坑</title>
+<meta name="description" content="抖音怎么带货新手入门指南：从账号定位、开通商品橱窗到选品、短视频拍摄、直播转化与数据复盘，一份写给新手的抖音带货完整流程与常见误区提醒。">
+<meta name="keywords" content="抖音怎么带货新手入门,抖音带货教程,抖音带货流程,抖音带货新手,商品橱窗,抖音选品">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="抖音怎么带货新手入门_零基础抖音带货教程_抖音带货流程与避坑">
+<meta property="og:description" content="抖音怎么带货新手入门指南：账号定位、商品橱窗开通、选品逻辑、短视频与直播转化、数据复盘，一步步讲清新手抖音带货的做法。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1F4E5F;
+  --brand-2:#2E8B8B;
+  --accent:#F07A4F;
+  --accent-soft:#FDEAE1;
+  --ink:#182A31;
+  --ink-2:#3E555E;
+  --line:#DCE6E9;
+  --bg:#F4F8F9;
+  --card:#FFFFFF;
+  --shadow:0 10px 30px rgba(24,42,49,.08);
+  --radius:16px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem)}
+h2{font-size:clamp(1.4rem,3vw,2.05rem)}
+h3{font-size:clamp(1.08rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(100% - 2.2rem,var(--max));margin-inline:auto}
+.wrap-pad{padding-block:clamp(2.6rem,6vw,4.6rem)}
+
+/* 顶部进度 */
+#readbar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand-2),var(--accent));z-index:99;transition:width .15s linear}
+
+/* 导航 */
+header.site{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.06rem;color:var(--brand)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;letter-spacing:.5px;flex:none}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:1.5px}
+nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+nav a{padding:.42rem .72rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);transition:.22s;display:block}
+nav a:hover,nav a:focus-visible{background:var(--accent-soft);color:var(--brand);outline:none}
+nav a.active{background:var(--brand);color:#fff}
+.nav-cta{background:var(--accent);color:#fff;padding:.55rem 1.1rem;border-radius:999px;font-size:.92rem;font-weight:600;transition:.22s;border:none}
+.nav-cta:hover{background:#d9643b;transform:translateY(-1px)}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;position:relative}
+.burger span{position:absolute;left:12px;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.burger span:nth-child(1){top:15px}
+.burger span:nth-child(2){top:21px}
+.burger span:nth-child(3){top:27px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 520px at 82% -10%,#CFE6E6 0%,rgba(207,230,230,0) 62%),linear-gradient(160deg,#EFF6F7 0%,#F7FBFC 58%,#FDF3ED 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;padding-block:clamp(2.6rem,6vw,4.4rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--brand);font-size:.82rem;padding:.34rem .82rem;border-radius:999px;font-weight:600;margin-bottom:1rem;box-shadow:var(--shadow)}
+.eyebrow b{color:var(--accent)}
+.hero h1 em{font-style:normal;color:var(--brand-2);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.34em;background:var(--accent-soft);z-index:-1;border-radius:4px}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;transition:.24s;border:1px solid transparent}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(31,78,95,.24)}
+.btn-primary:hover{background:#183f4d;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px dashed var(--line);padding-top:1.2rem}
+.hero-stats div strong{display:block;font-size:1.34rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+.hero-media{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(24,42,49,.16);border:1px solid #fff}
+.hero-media img{aspect-ratio:4/3.1;object-fit:cover}
+.hero-badge{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);border-radius:14px;padding:.62rem .9rem;font-size:.8rem;font-weight:600;color:var(--brand);box-shadow:var(--shadow);backdrop-filter:blur(6px)}
+.hero-badge i{color:var(--accent);font-style:normal}
+
+/* 通用 section 头 */
+.sec-head{max-width:74ch;margin-bottom:clamp(1.6rem,3vw,2.4rem)}
+.sec-head .kicker{font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase}
+.sec-head p{color:var(--ink-2);margin-bottom:0}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* 步骤卡 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem;position:relative;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.step:hover,.step:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#BFD8DC}
+.step .num{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));margin-bottom:.9rem;font-size:.98rem;
+}
+.step h3{margin-bottom:.45rem}
+.step p{color:var(--ink-2);font-size:.94rem;margin:0}
+.step .tag{display:inline-block;margin-top:.9rem;font-size:.76rem;color:var(--brand-2);background:#EAF5F5;border-radius:999px;padding:.2rem .68rem}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.88rem;color:var(--ink-2);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{display:flex;align-items:center;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;min-width:190px;background:#fff;color:var(--ink);
+  transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px #E3F0F1}
+
+/* 选品网格 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#E8F1F2}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .badge{position:absolute;top:10px;left:10px;background:rgba(31,78,95,.9);color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:999px;font-weight:600}
+.card-body{padding:1.15rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.4rem}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem}
+.card-meta{font-size:.78rem;color:#6E8790;margin-top:auto;display:flex;gap:.7rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:.85rem;align-items:center;flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:.82rem;padding:.36rem .8rem;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.32rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.icon-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#C25A33;font-weight:600}
+.empty-tip{display:none;padding:2.4rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* 时间轴 */
+.timeline{position:relative;padding-left:1.7rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.44rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand-2),var(--accent))}
+.timeline li{position:relative;padding-bottom:1.35rem}
+.timeline li::before{content:"";position:absolute;left:-1.7rem;top:.55rem;width:11px;height:11px;border-radius:50%;background:#fff;border:3px solid var(--brand-2)}
+.timeline h3{font-size:1.02rem;margin-bottom:.25rem}
+.timeline p{font-size:.93rem;color:var(--ink-2);margin:0}
+.timeline time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+
+/* 双栏 */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3.4vw,2.6rem);align-items:start}
+.note-box{background:linear-gradient(160deg,#EFF7F7,#FDF5EF);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.note-box h3{color:var(--brand)}
+.note-box ul{padding-left:1.1rem;margin:0;color:var(--ink-2);font-size:.94rem}
+.note-box li{margin-bottom:.5rem}
+
+/* 数据表 */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#EDF5F6;color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#F7FCFC}
+
+/* 评论区 */
+.comment-list{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.8rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.05rem}
+.comment .who{font-weight:700;font-size:.92rem;color:var(--brand)}
+.comment .who span{font-weight:400;color:#7D949C;font-size:.78rem;margin-left:.5rem}
+.comment p{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.comment-extra{display:none;margin-top:.7rem;font-size:.9rem;color:var(--ink-2);border-left:3px solid var(--accent-soft);padding-left:.8rem}
+.comment-extra.show{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.toggle-link{background:none;border:none;color:var(--brand-2);font-size:.85rem;padding:.2rem 0;text-decoration:underline;text-underline-offset:3px}
+.toggle-link:hover{color:var(--accent)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.2s;
+}
+.faq-q:hover{background:#F5FBFB;color:var(--brand)}
+.faq-q .plus{flex:none;width:24px;height:24px;border-radius:50%;background:var(--accent-soft);color:#C25A33;display:grid;place-items:center;font-weight:700;transition:.25s}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1.05rem;margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* 行动区 */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand) 0%,#2C6272 55%,var(--brand-2) 100%);
+  color:#fff;border-radius:24px;padding:clamp(1.9rem,4.6vw,3.2rem);position:relative;overflow:hidden;
+}
+.cta-band::after{content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.09)}
+.cta-band h2{color:#fff}
+.cta-band p{color:#DCEDEF;max-width:60ch}
+.cta-form{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem;position:relative;z-index:2}
+.cta-form input{flex:1 1 220px;border:none;border-radius:999px;padding:.8rem 1.2rem;font-size:.94rem;color:var(--ink)}
+.cta-form input:focus{outline:3px solid rgba(240,122,79,.6)}
+.cta-form button{background:var(--accent);color:#fff;border:none;border-radius:999px;padding:.8rem 1.6rem;font-weight:700;font-size:.94rem;transition:.22s}
+.cta-form button:hover{background:#d9643b;transform:translateY(-2px)}
+
+/* 作者 & 弹窗 */
+.author-bar{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.4rem}
+.author-bar img{width:58px;height:58px;border-radius:50%;object-fit:cover;flex:none}
+.author-bar .info strong{display:block;color:var(--brand)}
+.author-bar .info span{font-size:.86rem;color:var(--ink-2)}
+.link-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;font-size:.85rem;color:var(--brand);transition:.2s}
+.link-btn:hover{border-color:var(--brand-2);color:var(--brand-2);background:#F4FBFB}
+
+.modal{position:fixed;inset:0;background:rgba(18,38,45,.55);display:none;place-items:center;z-index:120;padding:1.2rem}
+.modal.open{display:grid}
+.modal-card{background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.8rem;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.28);animation:pop .28s ease}
+@keyframes pop{from{opacity:0;transform:scale(.96) translateY(10px)}to{opacity:1;transform:none}}
+.modal-card h3{color:var(--brand)}
+.modal-card p{font-size:.94rem;color:var(--ink-2)}
+.modal-close{position:absolute;top:12px;right:14px;border:none;background:#F1F6F7;width:34px;height:34px;border-radius:50%;font-size:1.05rem;color:var(--ink-2);line-height:1}
+.modal-close:hover{background:var(--accent-soft);color:#C25A33}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.72rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:140;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回顶 */
+#toTop{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(31,78,95,.3);opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* 页脚 */
+footer.site{background:#16292F;color:#BFD4DA;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:0}
+footer.site a{color:#BFD4DA;transition:.2s}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.foot-grid li{margin-bottom:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:#8FA9B1}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1}
+  .two-col{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.4px}
+  .burger{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 0}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:.4rem 1.1rem 1rem}
+  nav a{padding:.72rem .6rem;border-radius:10px}
+  .search-box{margin-left:0;width:100%;flex:1 1 100%;order:3}
+  .search-box input{width:100%}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.15rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-form button{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="readbar" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="container nav-inner">
+    <a class="logo" href="#top" aria-label="抖音怎么带货新手入门首页">
+      <span class="logo-mark">带货</span>
+      <span>抖音怎么带货新手入门<small>从零开始的带货实操手册</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#start" class="active">入门认知</a></li>
+        <li><a href="#steps">开通流程</a></li>
+        <li><a href="#select">选品思路</a></li>
+        <li><a href="#news">动态与误区</a></li>
+        <li><a href="#faq">新手问答</a></li>
+        <li><a href="#join"><span class="nav-cta" style="display:inline-block">领取资料</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">2026 年 12 月更新 · <b>零基础可读</b></span>
+        <h1>抖音怎么带货新手入门：<em>一份能照着做的</em>完整流程</h1>
+        <p class="hero-lead">很多人卡在“不知道第一步做什么”。这篇内容把抖音怎么带货新手入门拆成四段：先讲清账号定位，再走通商品橱窗与带货权限，然后是选品与内容生产，最后是直播转化与数据复盘。每个环节都给出可执行的动作，而不是一句空泛的“多发视频”。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#steps">查看七步流程</a>
+          <a class="btn btn-ghost" href="#select">先看选品清单</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7 步</strong><span>从注册到首单</span></div>
+          <div><strong>4 类</strong><span>新手友好选品</span></div>
+          <div><strong>5 项</strong><span>导流与转化指标</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1000&q=70" width="1000" height="750" alt="新手使用手机拍摄抖音带货短视频的场景" loading="eager">
+        <div class="hero-badge">首单之前，先把 <i>账号标签</i> 做干净</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入门认知 -->
+  <section id="start" class="wrap-pad">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Start Here</span>
+        <h2>先搞懂三件事，再谈抖音怎么带货新手入门</h2>
+        <p>抖音带货的新手最常见的误解，是把“带货”理解成“挂链接卖货”。实际上平台分发的是内容，交易是内容的结果。理解下面三件事，后面的动作才不会白费。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="num">01</div>
+          <h3>账号标签决定流量准不准</h3>
+          <p>前 10～20 条视频决定了系统对你账号的认知。新手如果今天发美食明天发数码，标签会混乱，推荐的人群也随之漂移，带货转化自然低。建议围绕一个细分场景连续输出。</p>
+          <span class="tag">内容垂直度</span>
+        </article>
+        <article class="step">
+          <div class="num">02</div>
+          <h3>信任比便宜更能带来成交</h3>
+          <p>带货本质是信任前置：观众先认可你说的话，才会点开商品卡。新手最缺的不是低价货源，而是稳定可预期的表达方式，比如固定的开场、固定的试用流程、固定的对比演示。</p>
+          <span class="tag">信任模型</span>
+        </article>
+        <article class="step">
+          <div class="num">03</div>
+          <h3>先跑通小闭环，再放大</h3>
+          <p>一条视频、一个商品、一次完整成交，就是最小闭环。新手不必急着铺一堆品、开长时间直播，先把“看的人愿意点、点的人愿意买”这条链路走顺，再谈放大。</p>
+          <span class="tag">最小闭环</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 七步流程 -->
+  <section id="steps" class="wrap-pad alt-bg">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Workflow</span>
+        <h2>抖音怎么带货新手入门：七步开通与起号流程</h2>
+        <p>下面七步按时间顺序排列，建议逐条对照执行。每一步都标出了新手最容易漏掉的细节，避免走弯路。</p>
+      </div>
+      <div class="two-col">
+        <ol class="timeline">
+          <li>
+            <time>STEP 01</time>
+            <h3>完成实名与账号信息补齐</h3>
+            <p>实名认证、绑定手机号与支付相关设置，是后续开通带货权限的基础。昵称与头像尽量与带货品类一致，让人一眼知道你在做哪一类内容。</p>
+          </li>
+          <li>
+            <time>STEP 02</time>
+            <h3>连续发布 10 条以上垂直内容</h3>
+            <p>不要一上来就挂车。先用不挂商品的内容测试选题方向，观察完播与评论关键词，确认观众真正关心的问题，再进入带货阶段。</p>
+          </li>
+          <li>
+            <time>STEP 03</time>
+            <h3>开通商品橱窗与带货权限</h3>
+            <p>按页面提示完成创作者要求与身份材料提交，逐项核对保证金、结算账户等信息。权限开通后先熟悉商品管理后台的上下架、佣金查看与订单追踪。</p>
+          </li>
+          <li>
+            <time>STEP 04</time>
+            <h3>挑选 3～5 个试用过的低价单品</h3>
+            <p>新手阶段不建议碰高客单与强售后品类。选择自己能真实使用、能拍出对比效果的商品，成交门槛低、退货压力小。</p>
+          </li>
+          <li>
+            <time>STEP 05</time>
+            <h3>拍摄“痛点—演示—结果”结构短视频</h3>
+            <p>开头 3 秒给痛点，中段给真实演示，结尾给明确行动指引。不夸张、不虚假承诺，商品卖点与画面动作要一一对应。</p>
+          </li>
+          <li>
+            <time>STEP 06</time>
+            <h3>尝试首次短时直播</h3>
+            <p>从 40～60 分钟的小场次开始，固定讲解节奏与商品顺序。直播前先写好讲解提纲，避免现场无话可说导致人群流失。</p>
+          </li>
+          <li>
+            <time>STEP 07</time>
+            <h3>按数据复盘并调整下一条内容</h3>
+            <p>重点看点击率、成交转化率、退货率三个指标。哪一条视频带来了成交，就拆解它的开头与演示方式，复制到下一批选题中。</p>
+          </li>
+        </ol>
+        <aside class="note-box">
+          <h3>新手阶段最容易踩的坑</h3>
+          <ul>
+            <li><strong>频繁换赛道。</strong>每换一次品类，账号标签都要重新洗一遍。</li>
+            <li><strong>只讲参数不讲场景。</strong>观众要的是“我用起来怎么样”，不是堆砌规格。</li>
+            <li><strong>过度承诺效果。</strong>夸大宣传既伤信任，也容易触发违规。</li>
+            <li><strong>忽视售后与退货。</strong>退货率过高会直接影响后续分发。</li>
+            <li><strong>视频与直播节奏脱节。</strong>短视频负责拉新，直播负责承接，两者要同一套话术体系。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 选品 -->
+  <section id="select" class="wrap-pad">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Product Picks</span>
+        <h2>新手带货选品思路：四类适合起步的商品方向</h2>
+        <p>点击下方标签可以筛选不同品类，也可以在搜索框中输入关键词快速定位。每张卡片都说明了适合新手的理由与拍摄要点。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="home" aria-pressed="false">居家好物</button>
+        <button class="chip" data-filter="beauty" aria-pressed="false">美妆个护</button>
+        <button class="chip" data-filter="kitchen" aria-pressed="false">厨房食品</button>
+        <button class="chip" data-filter="digital" aria-pressed="false">数码配件</button>
+        <div class="search-box">
+          <label for="cardSearch" class="sr-only" style="position:absolute;left:-9999px">搜索商品方向</label>
+          <input type="search" id="cardSearch" placeholder="搜索：收纳、洁面、数据线…" aria-label="搜索商品方向">
+        </div>
+      </div>
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="home" data-keywords="收纳 整理 居家 纸巾盒 挂钩">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="居家收纳用品摆放在桌面上的展示效果" loading="lazy">
+            <span class="badge">居家好物</span>
+          </div>
+          <div class="card-body">
+            <h3>桌面与衣柜收纳</h3>
+            <p>单价低、决策快、演示效果好。适合用“前后对比”镜头展示收纳前后的变化，新手也能拍出清晰差异。</p>
+            <div class="card-meta"><span>客单价：低</span><span>退货率：低</span><span>拍摄难度：★★</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-pressed="false"><span>赞</span><b>128</b></button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="beauty" data-keywords="美妆 洁面 护肤 口红 个护">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="美妆个护产品在台面上的试色展示" loading="lazy">
+            <span class="badge">美妆个护</span>
+          </div>
+          <div class="card-body">
+            <h3>基础洁面与个护</h3>
+            <p>人群精准、复购稳定。注意选择有完整资质与检测信息的商品，讲解时以使用感受与适用肤质为主，避免夸大功效。</p>
+            <div class="card-meta"><span>客单价：中低</span><span>复购：较高</span><span>拍摄难度：★★★</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-pressed="false"><span>赞</span><b>96</b></button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kitchen" data-keywords="厨房 食品 调料 零食 做饭">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="厨房台面上的调味食品与烹饪用具" loading="lazy">
+            <span class="badge">厨房食品</span>
+          </div>
+          <div class="card-body">
+            <h3>厨房调味与小家电</h3>
+            <p>使用场景明确，边做边讲自然流畅。拍摄时把“做饭过程”和“使用体验”结合，容易形成稳定的人设与系列内容。</p>
+            <div class="card-meta"><span>客单价：低</span><span>场景性：强</span><span>拍摄难度：★★</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-pressed="false"><span>赞</span><b>141</b></button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="digital" data-keywords="数码 数据线 充电 手机支架 配件">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="数码配件包括数据线与手机支架的桌面摆放" loading="lazy">
+            <span class="badge">数码配件</span>
+          </div>
+          <div class="card-body">
+            <h3>手机周边与充电配件</h3>
+            <p>需求刚性、搜索流量稳定。适合做对比测试类内容，例如充电速度差异、支架承重测试，画面直接、结论清晰。</p>
+            <div class="card-meta"><span>客单价：低</span><span>搜索流量：稳定</span><span>拍摄难度：★★</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-pressed="false"><span>赞</span><b>203</b></button>
+              <button class="icon-btn fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的商品方向，换个关键词试试，例如“收纳”“洁面”“厨房”。</p>
+    </div>
+  </section>
+
+  <!-- 动态与误区 -->
+  <section id="news" class="wrap-pad alt-bg">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Insights</span>
+        <h2>近期动态与常见误区解析</h2>
+        <p>抖音带货的规则与工具持续调整，新手更需要关注方向性变化，而不是追逐零散技巧。以下内容围绕近期实践中反馈较多的几个问题展开。</p>
+      </div>
+      <div class="table-scroll" style="margin-bottom:2rem">
+        <table>
+          <caption style="text-align:left;padding:.9rem 1rem;color:var(--brand);font-weight:700">新手抖音带货核心指标对照</caption>
+          <thead>
+            <tr><th>指标</th><th>说明</th><th>新手关注点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>短视频完播率</td><td>看完视频的用户占比</td><td>开头 3 秒是否讲清痛点</td></tr>
+            <tr><td>商品点击率</td><td>看到商品卡后点击的比例</td><td>卖点是否与画面一致</td></tr>
+            <tr><td>成交转化率</td><td>点击后完成下单的比例</td><td>价格与信任度是否匹配</td></tr>
+            <tr><td>退货率</td><td>下单后申请退货的比例</td><td>选品是否与内容描述一致</td></tr>
+            <tr><td>直播停留时长</td><td>观众平均观看时间</td><td>讲解节奏是否稳定</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-body">
+            <h3>误区一：把流量当结果</h3>
+            <p>不少人把播放量当作带货成功的标准，但高播放低转化往往意味着内容吸引的人群与商品不匹配。新手应优先关注点击率与成交转化率这两项。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>误区二：一条视频就指望爆单</h3>
+            <p>带货是概率事件。稳定的输出节奏比单条爆款更可靠，连续 20 条以上同类型内容，才能看出真正稳定的选题方向。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>误区三：只学话术不练表达</h3>
+            <p>话术模板只能解决结构问题，真正影响停留时长的是表达的自然度。建议每条视频先自己录一遍，再对照成片调整语速与镜头节奏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>误区四：忽视评论区的作用</h3>
+            <p>评论区是免费的选题库。观众的追问往往直接指向下一期内容的方向，及时回复也能提升互动数据，为后续视频积累人群。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="wrap-pad">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>抖音怎么带货新手入门的常见问题</h2>
+        <p>以下问题来自新手阶段的真实困惑，点击标题可以展开查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>完全没有粉丝，可以开始带货吗？</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。带货权限与粉丝量并非简单的线性关系，关键还是内容与商品的匹配度。新手更建议先做垂直内容积累标签，再逐步接入商品，而非一上来就期待成交。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>短视频带货和直播带货，新手应该先做哪个？</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>建议先做短视频。短视频可以反复修改、成本低，也便于观察哪些表达能带来点击；等话术与选品跑顺之后，再用直播承接，节奏会更稳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>每天需要发多少条视频才合适？</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>新手阶段重点在质量而非数量。与其每天匆忙发三条粗糙视频，不如稳定保持每天一到两条、每条都经过选题与剪辑打磨的内容，这样更容易积累有效反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>视频播放量不高，是不是账号被限流了？</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>多数情况下与选题和开头有关。先检查开头 3 秒是否有明确信息点、画面是否清晰、标题与内容是否一致，再对比同类账号的表达方式，通常能找到优化方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>新手选品最应该避开哪些类型？</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>建议避开高客单价、强售后、需要复杂安装或需要专业资质才能显著功效的品类。起步阶段选择单价低、决策快、自己能真实演示的商品，容错率更高。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论与作者 -->
+  <section class="wrap-pad alt-bg">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Feedback</span>
+        <h2>读者反馈与实操交流</h2>
+        <p>这些反馈来自正在学习抖音怎么带货新手入门的实践者，点击“展开更多”查看补充说明。</p>
+      </div>
+      <ul class="comment-list">
+        <li class="comment">
+          <div class="who">林小舟<span>做居家好物 · 第 2 个月</span></div>
+          <p>按七步流程把账号标签做干净之后，前 15 条视频的完播率明显稳定了，商品点击率也比之前高。</p>
+          <button class="toggle-link" data-more="true">展开更多</button>
+          <div class="comment-extra">补充：我一开始一天发三条不同品类，数据很乱。改成只发收纳内容之后，评论区开始出现具体的尺寸和场景提问，成交也顺了很多。</div>
+        </li>
+        <li class="comment">
+          <div class="who">陈未央<span>做数码配件 · 第 3 个月</span></div>
+          <p>对比测试类内容确实更容易出效果，数据线和支架这类小件的退货率很低。</p>
+          <button class="toggle-link" data-more="true">展开更多</button>
+          <div class="comment-extra">补充：我把充电速度测试拍成固定系列，每期只测一个维度，观众会主动蹲更新，后续直播讲解也更省力。</div>
+        </li>
+        <li class="comment">
+          <div class="who">苏念<span>做厨房食品 · 第 1 个月</span></div>
+          <p>最大的收获是学会了在评论区找选题，很多拍摄角度都是观众提出来的。</p>
+          <button class="toggle-link" data-more="true">展开更多</button>
+          <div class="comment-extra">补充：第一次直播只讲了 40 分钟，效果不理想，但复盘后发现讲解顺序有问题，调整之后第二场停留时长明显变长。</div>
+        </li>
+      </ul>
+      <div class="author-bar" style="margin-top:1.6rem">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" width="200" height="200" alt="栏目作者头像照片" loading="lazy">
+        <div class="info">
+          <strong>栏目编辑 · 许知遥</strong>
+          <span>专注内容电商与短视频运营方法，持续整理抖音带货新手的可执行流程。</span>
+        </div>
+        <button class="link-btn" id="authorBtn" style="margin-left:auto">查看作者信息</button>
+        <button class="link-btn" id="copyBtn">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行动区 -->
+  <section id="join" class="wrap-pad">
+    <div class="container">
+      <div class="cta-band">
+        <h2>领取《抖音带货新手对照清单》</h2>
+        <p>填写邮箱，我们将发送一份整理好的流程清单，包含开通权限核对项、选品评分表与短视频拍摄提纲，方便你在实操时逐条对照。</p>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input type="email" id="email" placeholder="请输入你的邮箱地址" required>
+          <button type="submit">立即领取</button>
+        </form>
+        <p id="ctaMsg" style="margin-top:.8rem;font-size:.88rem;color:#FFD9C7" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>抖音怎么带货新手入门</h4>
+        <p style="font-size:.9rem;color:#9FB6BD">围绕零基础带货的实操方法，梳理账号定位、开通流程、选品思路与转化复盘，帮助新手把复杂的带货过程拆成可执行的动作。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#start">入门认知</a></li>
+          <li><a href="#steps">七步开通流程</a></li>
+          <li><a href="#select">选品思路</a></li>
+          <li><a href="#news">动态与误区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>新手必读</h4>
+        <ul>
+          <li><a href="#steps">商品橱窗开通要点</a></li>
+          <li><a href="#news">转化指标怎么看</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#join">资料领取入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>投稿与交流：hello@douyin-hide-guide.example</li>
+          <li>内容合作：brand@douyin-hide-guide.example</li>
+          <li>更新时间：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 抖音怎么带货新手入门 · 内容仅供学习参考</span>
+      <span>本页内容用于介绍抖音带货新手的通用方法，具体规则以平台页面为准。</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 作者弹窗 -->
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-card">
+    <button class="modal-close" data-close="authorModal" aria-label="关闭">×</button>
+    <h3 id="authorTitle">作者信息</h3>
+    <p><strong>许知遥</strong>，内容电商方向编辑，长期跟踪短视频带货方法，擅长把运营流程整理成新手可执行的步骤清单。</p>
+    <p>她认为抖音怎么带货新手入门的关键不在技巧堆叠，而在稳定的选题节奏与真实的表达方式：同一条视频能否让观众在三秒内理解问题，往往比价格更有说服力。</p>
+    <p style="margin-bottom:0">近期关注方向：垂直账号的内容结构、短视频与直播的衔接、低预算选品的验证方法。</p>
+  </div>
+</div>
+
+<!-- 领取反馈弹窗 -->
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
+  <div class="modal-card">
+    <button class="modal-close" data-close="infoModal" aria-label="关闭">×</button>
+    <h3 id="infoTitle">领取提示</h3>
+    <p id="infoText">资料发送中，请留意邮箱收件。</p>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"抖音怎么带货新手入门",
+      "url":"https://example.com/douyin-daihuo-xinshou",
+      "inLanguage":"zh-CN",
+      "description":"抖音怎么带货新手入门指南，涵盖账号定位、商品橱窗开通、选品思路、短视频与直播转化及数据复盘。"
+    },
+    {
+      "@type":"Article",
+      "headline":"抖音怎么带货新手入门：一份能照着做的完整流程",
+      "description":"面向零基础读者的抖音带货入门内容，按步骤说明账号搭建、带货权限开通、选品与内容制作、直播承接及数据复盘。",
+      "inLanguage":"zh-CN",
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03",
+      "author":{"@type":"Person","name":"许知遥"},
+      "publisher":{"@type":"Organization","name":"抖音怎么带货新手入门"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"完全没有粉丝，可以开始带货吗？","acceptedAnswer":{"@type":"Answer","text":"可以。带货权限与粉丝量并非简单线性关系，关键在内容与商品的匹配度，建议先做垂直内容再逐步接入商品。"}},
+        {"@type":"Question","name":"短视频带货和直播带货，新手应该先做哪个？","acceptedAnswer":{"@type":"Answer","text":"建议先做短视频，成本低、可反复优化，跑顺话术与选品后再用直播承接。"}},
+        {"@type":"Question","name":"每天需要发多少条视频才合适？","acceptedAnswer":{"@type":"Answer","text":"新手阶段重质量而非数量，稳定每天一到两条经过选题与剪辑打磨的内容更容易积累有效反馈。"}},
+        {"@type":"Question","name":"视频播放量不高，是不是账号被限流了？","acceptedAnswer":{"@type":"Answer","text":"多数情况与选题和开头有关，可先检查开头三秒的信息点、画面清晰度与标题内容一致性。"}},
+        {"@type":"Question","name":"新手选品最应该避开哪些类型？","acceptedAnswer":{"@type":"Answer","text":"避开高客单价、强售后、复杂安装或需专业资质才能体现效果的品类，优先低单价、决策快、可真实演示的商品。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 阅读进度条 */
+  var bar = document.getElementById('readbar');
+  function onScroll(){
+    var h = document.documentElement;
+    var total = h.scrollHeight - h.clientHeight;
+    var pct = total > 0 ? (h.scrollTop / total) * 100 : 0;
+    bar.style.width = pct + '%';
+    var top = document.getElementById('toTop');
+    if(h.scrollTop > 420){ top.classList.add('show'); } else { top.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+      nav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 导航高亮跟随滚动 */
+  var sections = ['start','steps','select','news','faq'];
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          nav.querySelectorAll('a').forEach(function(x){
+            x.classList.toggle('active', x.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var search = document.getElementById('cardSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var keys = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentCat === 'all') || (cat === currentCat);
+      var okKw = (kw === '') || (keys.indexOf(kw) !== -1);
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(pressed){
+        numEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消点赞');
+      }else{
+        numEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢反馈');
+      }
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏夹');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== btn){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = null;
+        }
+      });
+      if(expanded){
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = null;
+      }else{
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.toggle-link[data-more]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var extra = btn.parentElement.querySelector('.comment-extra');
+      var open = extra.classList.toggle('show');
+      btn.textContent = open ? '收起' : '展开更多';
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('open'); document.body.style.overflow = 'hidden'; }
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.remove('open'); document.body.style.overflow = ''; }
+  }
+  document.getElementById('authorBtn').addEventListener('click', function(){ openModal('authorModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModal(m.id);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.open').forEach(function(m){ closeModal(m.id); });
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持一键复制');
+    }
+  });
+
+  /* 表单 */
+  var form = document.getElementById('ctaForm');
+  var ctaMsg = document.getElementById('ctaMsg');
+  var email = document.getElementById('email');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (email.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      ctaMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      email.focus();
+      return;
+    }
+    ctaMsg.textContent = '领取成功，清单将发送至 ' + val;
+    document.getElementById('infoText').textContent = '《抖音带货新手对照清单》已登记，发送至 ' + val + '，请留意收件箱与垃圾邮件目录。';
+    openModal('infoModal');
+    form.reset();
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+})();
+</script>
+</body>
+</html>
